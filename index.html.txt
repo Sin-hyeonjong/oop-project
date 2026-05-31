@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>OOP Project</title>
+</head>
+
+<body align="center">
+
+<h1>Vehicle OOP System</h1>
+
+<h2>VehicleADT</h2>
+↓
+<h2>Vehicle</h2>
+
+<button onclick="car()">Car</button>
+<button onclick="truck()">Truck</button>
+<button onclick="motor()">Motorcycle</button>
+
+<h3 id="result">클릭하세요</h3>
+
+<script>
+
+function car() {
+    document.getElementById("result").innerHTML =
+    "Car : 속도 +20";
+}
+
+function truck() {
+    document.getElementById("result").innerHTML =
+    "Truck : 적재량 +40";
+}
+
+function motor() {
+    document.getElementById("result").innerHTML =
+    "Motorcycle : 민첩성 +30";
+}
+
+</script>
+
+</body>
+</html>
